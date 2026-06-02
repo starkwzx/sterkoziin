@@ -1,1 +1,1 @@
-# sterkoziin
+# STARK LABORATORIES
